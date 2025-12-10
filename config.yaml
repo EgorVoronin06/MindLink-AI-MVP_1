@@ -1,0 +1,10 @@
+app:
+  name: "MindLink AI"
+  region: "югра"
+deepface:
+  detector: "retinaface"
+  database: "backend/app/ai-psycho-module/database/cases.db"
+  embeddings: "backend/app/ai-psycho-module/database/embeddings.npy"
+frontend:
+  theme: "dark"
+
